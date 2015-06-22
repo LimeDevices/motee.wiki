@@ -168,7 +168,7 @@ It's really simple, just use apropiate function with direction (Motee::FORWARD o
 motor.setSpeed(Motee::FORWARD, 63); 
 
 //only half in opposite
-motor.setSpeed(Motee::REVERSED, 30);
+motor.setSpeed(Motee::REVERSE, 30);
 ```
 There is also signed version of this function, where sign of speed indicates the direction. This code and one above mean the same:
 ```c++
