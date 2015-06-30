@@ -1,8 +1,8 @@
 MOTEE Tutorial
 ==============
-There are various possible backends for this library, for avr, stm, rpi. All of them could be used with frontend library in C (see directiories in repository), thus making code as portable as possible (all you need to change when migrating to other platform is change `i2c.h`, `i2c.c` and `utils.h`). Version for arduino uses files for avr and packs them into nicer c++ interface, making it very similar to it. This tutorial focuses on explaining basic usage of each frontend library (for C and for arduino).
+Before you start to code check how to [[install|Installation]] the library. It's very easy to port library to new environment (all you have to do is provide i2c communication funcions, see `development` branch).
 
-##Tutorial for C
+##Tutorial for C (AVR, RPI)
 ####Initialization
 First, we have to initialize our library, by calling:
 ```c
@@ -115,7 +115,7 @@ moteeSoftSet(3, MOTEE_FORWARD, 63, 1000);
 to change speed to 63 in 1s, and do everything in 'background'.
 
 
-##Tutorial for Arduino
+##Tutorial for C++ (Arduino)
 ####Before we start
 First thing we have to do is to initialize the library, it's done by calling:
 ```c++
