@@ -1,8 +1,6 @@
 Device's number
 ---------------
-Device number is set by input from pins A0 and A1, which can be tied
-to VCC, GND, or left open. No two motee's with same id can be attached
-to same microcontroller.
+Device number is set by input from pins A0 and A1, which can be tied to VCC, GND, or left open. No two MOTEEs with same id can be attached to same microcontroller.
 
 |  ID  |  A1 pin  |  A0 pin  | Address | 
 | :--: | :------: | :------: | :-----: | 
